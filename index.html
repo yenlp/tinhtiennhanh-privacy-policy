@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách bảo mật - Tính Tiền Nhanh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            color: #374151; /* gray-700 */
+            background-color: #f9fafb; /* gray-50 */
+        }
+        h1 {
+            color: #00796B; /* Teal */
+        }
+        h2 {
+            color: #00796B; /* Teal */
+            border-bottom: 2px solid #e5e7eb; /* gray-200 */
+        }
+        h3 {
+            color: #004D40; /* Darker Teal */
+        }
+        a {
+            color: #00796B; /* Teal */
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #004D40; /* Darker Teal */
+        }
+        /* Style adjustments via Tailwind below */
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+<div class="container mx-auto max-w-3xl p-6 md:p-10 bg-white shadow-lg my-10 rounded-lg">
+    <h1 class="text-3xl md:text-4xl font-bold mb-4 text-center">Chính sách bảo mật cho Ứng dụng Tính Tiền Nhanh</h1>
+    <p class="text-center text-gray-500 mb-10"><strong>Ngày hiệu lực:</strong> 1/11/2025</p>
+
+    <section class="space-y-4 mb-8">
+        <p>Chào mừng bạn đến với Tính Tiền Nhanh ("Ứng dụng"), được cung cấp bởi Yen Le ("chúng tôi"). Chính sách bảo mật này giải thích cách chúng tôi thu thập, sử dụng, tiết lộ và bảo vệ thông tin của bạn khi bạn sử dụng Ứng dụng của chúng tôi.</p>
+
+        <p class="font-semibold bg-yellow-100 p-3 rounded border border-yellow-300 text-yellow-800">Vui lòng đọc kỹ chính sách bảo mật này. <strong>NẾU BẠN KHÔNG ĐỒNG Ý VỚI CÁC ĐIỀU KHOẢN CỦA CHÍNH SÁCH BẢO MẬT NÀY, VUI LÒNG KHÔNG TRUY CẬP HOẶC SỬ DỤNG ỨNG DỤNG.</strong></p>
+
+        <p>Chúng tôi có quyền thay đổi Chính sách bảo mật này bất kỳ lúc nào và vì bất kỳ lý do gì. Chúng tôi sẽ thông báo cho bạn về bất kỳ thay đổi nào bằng cách cập nhật ngày "Ngày hiệu lực" của Chính sách bảo mật này. Bạn nên xem lại Chính sách bảo mật này định kỳ để được thông báo về các cập nhật. Bạn sẽ được coi là đã được thông báo, sẽ phải tuân theo và sẽ được coi là đã chấp nhận các thay đổi trong bất kỳ Chính sách bảo mật sửa đổi nào khi bạn tiếp tục sử dụng Ứng dụng sau ngày Chính sách bảo mật sửa đổi đó được đăng.</p>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">1. THU THẬP THÔNG TIN CỦA BẠN</h2>
+
+        <p class="mb-6">Chúng tôi có thể thu thập thông tin về bạn theo nhiều cách khác nhau. Thông tin chúng tôi có thể thu thập trên Ứng dụng bao gồm:</p>
+
+        <h3 class="text-xl font-semibold mb-3 mt-6">a) Dữ liệu cá nhân:</h3>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li><strong>Thông tin đăng ký:</strong> Khi bạn đăng ký tài khoản, chúng tôi thu thập địa chỉ email và mật khẩu bạn cung cấp. Thông tin này được sử dụng để xác thực tài khoản và cho phép bạn đồng bộ dữ liệu trên nhiều thiết bị. Chúng tôi sử dụng Firebase Authentication cho mục đích này.</li>
+            <li><strong>Mã định danh người dùng (User ID):</strong> Firebase Authentication tự động gán một mã định danh duy nhất (UID) cho tài khoản của bạn.</li>
+        </ul>
+
+        <h3 class="text-xl font-semibold mb-3 mt-6">b) Dữ liệu kinh doanh (Do bạn nhập vào):</h3>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li><strong>Thông tin sản phẩm:</strong> Tên, giá, mã vạch, số lượng tồn kho, ngưỡng cảnh báo tồn kho.</li>
+            <li><strong>Dữ liệu giao dịch:</strong> Thông tin về các mặt hàng đã bán, tổng tiền, giảm giá, tiền khách đưa, tiền trả lại, thời gian giao dịch.</li>
+            <li><strong>Thông tin cửa hàng:</strong> Tên cửa hàng, địa chỉ, thông tin liên hệ (nếu bạn cung cấp trong cài đặt).</li>
+            <li><strong>Cài đặt ứng dụng:</strong> Thông tin máy in mặc định, nội dung chân hóa đơn, ngôn ngữ ưa thích.</li>
+        </ul>
+        <p class="bg-gray-100 p-3 rounded border border-gray-200 text-sm">Dữ liệu kinh doanh này được lưu trữ cục bộ trên thiết bị của bạn bằng cơ sở dữ liệu Isar. Nếu bạn đăng nhập bằng tài khoản (không phải khách), dữ liệu này sẽ được đồng bộ hóa và lưu trữ trên Cloud Firestore (một dịch vụ của Google Firebase) dưới mã định danh người dùng (UID) của bạn để sao lưu và sử dụng trên nhiều thiết bị.</p>
+
+        <h3 class="text-xl font-semibold mb-3 mt-6">c) Dữ liệu sử dụng và kỹ thuật (Tự động thu thập):</h3>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li><strong>Firebase Analytics:</strong> Chúng tôi sử dụng Firebase Analytics để thu thập thông tin ẩn danh về cách bạn tương tác với Ứng dụng, chẳng hạn như các tính năng được sử dụng, màn hình được xem, các nút được nhấn, tần suất sử dụng, thông tin thiết bị (loại, hệ điều hành), vị trí địa lý ước tính và thông tin nhân khẩu học tổng hợp (nếu có). Dữ liệu này giúp chúng tôi hiểu cách người dùng sử dụng ứng dụng, cải thiện trải nghiệm và đưa ra các quyết định phát triển sản phẩm. Đối với người dùng đã đăng nhập, dữ liệu Analytics có thể được liên kết với User ID của bạn.</li>
+            <li><strong>Firebase Crashlytics:</strong> Nếu Ứng dụng gặp sự cố, chúng tôi sử dụng Firebase Crashlytics để tự động thu thập thông tin về sự cố đó, bao gồm thông tin trạng thái thiết bị, mã định danh thiết bị duy nhất và dữ liệu sử dụng tại thời điểm xảy ra sự cố. Thông tin này chỉ được sử dụng để chẩn đoán và sửa lỗi.</li>
+            <li><strong>Firebase App Check:</strong> Chúng tôi sử dụng Firebase App Check với Play Integrity API (trên Android) để xác minh rằng các yêu cầu đến máy chủ phụ trợ Firebase của chúng tôi đến từ phiên bản Ứng dụng hợp lệ của bạn, giúp bảo vệ chống lại lạm dụng.</li>
+        </ul>
+
+        <h3 class="text-xl font-semibold mb-3 mt-6">d) Dữ liệu Giao dịch trong ứng dụng (In-App Purchase - IAP):</h3>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li>Khi bạn mua gói PRO, quá trình thanh toán được xử lý bởi Google Play Store hoặc Apple App Store. Chúng tôi không thu thập hoặc lưu trữ thông tin thanh toán chi tiết của bạn (như số thẻ tín dụng).</li>
+            <li>Chúng tôi nhận được thông tin xác nhận giao dịch (biên nhận/mã token) từ cửa hàng ứng dụng và gửi thông tin này đến máy chủ của chúng tôi (sử dụng Firebase Cloud Functions) để xác thực giao dịch và cấp quyền truy cập vào các tính năng PRO cho tài khoản của bạn. Ngày hết hạn của gói PRO được lưu trữ trong hồ sơ người dùng của bạn trên Firestore.</li>
+        </ul>
+
+        <h3 class="text-xl font-semibold mb-3 mt-6">e) Dữ liệu từ Quyền truy cập thiết bị:</h3>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li><strong>Bluetooth:</strong> Chúng tôi yêu cầu quyền truy cập Bluetooth (`BLUETOOTH_SCAN`, `BLUETOOTH_CONNECT`) để tìm kiếm và kết nối với máy in hóa đơn nhiệt Bluetooth theo yêu cầu của bạn. Chúng tôi không thu thập hoặc lưu trữ thông tin về các thiết bị Bluetooth khác gần đó.</li>
+            <li><strong>Camera:</strong> Chúng tôi yêu cầu quyền truy cập Camera khi bạn sử dụng tính năng quét mã vạch sản phẩm. Hình ảnh hoặc video từ camera chỉ được xử lý tạm thời trên thiết bị để nhận dạng mã vạch và không được lưu trữ hoặc gửi đi nơi khác.</li>
+        </ul>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">2. CÁCH CHÚNG TÔI SỬ DỤNG THÔNG TIN CỦA BẠN</h2>
+
+        <p class="mb-6">Việc có thông tin chính xác về bạn cho phép chúng tôi cung cấp cho bạn trải nghiệm mượt mà, hiệu quả và tùy chỉnh. Cụ thể, chúng tôi có thể sử dụng thông tin thu thập được về bạn qua Ứng dụng để:</p>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li>Tạo và quản lý tài khoản của bạn.</li>
+            <li>Cung cấp các chức năng cốt lõi của ứng dụng POS (quản lý sản phẩm, bán hàng, lịch sử, báo cáo).</li>
+            <li>Đồng bộ hóa dữ liệu kinh doanh của bạn trên các thiết bị khi bạn đăng nhập.</li>
+            <li>Xử lý các giao dịch mua trong ứng dụng và xác thực đăng ký gói PRO.</li>
+            <li>Cho phép bạn in hóa đơn qua PDF hoặc máy in nhiệt Bluetooth.</li>
+            <li>Phân tích cách sử dụng ứng dụng để cải thiện và tối ưu hóa Ứng dụng.</li>
+            <li>Chẩn đoán và khắc phục sự cố kỹ thuật và lỗi (sử dụng Crashlytics).</li>
+            <li>Ngăn chặn gian lận và bảo vệ an toàn cho dịch vụ của chúng tôi (sử dụng App Check).</li>
+            <li>Gửi cho bạn các thông báo liên quan đến tài khoản hoặc Ứng dụng (nếu cần).</li>
+        </ul>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">3. TIẾT LỘ THÔNG TIN CỦA BẠN</h2>
+
+        <p class="mb-6">Chúng tôi không bán hoặc cho thuê thông tin cá nhân của bạn cho bên thứ ba. Tuy nhiên, chúng tôi có thể chia sẻ thông tin chúng tôi đã thu thập về bạn trong một số tình huống nhất định với các nhà cung cấp dịch vụ bên thứ ba sau:</p>
+        <ul class="list-disc pl-6 space-y-4 mb-6">
+            <li>
+                <strong>Google Firebase:</strong> Chúng tôi sử dụng các dịch vụ của Firebase (do Google cung cấp) cho:
+                <ul class="list-circle pl-6 mt-2 space-y-1">
+                    <li>Xác thực người dùng (Authentication).</li>
+                    <li>Lưu trữ và đồng bộ dữ liệu (Cloud Firestore).</li>
+                    <li>Thu thập báo cáo sự cố (Crashlytics).</li>
+                    <li>Phân tích dữ liệu sử dụng (Analytics).</li>
+                    <li>Xác minh tính toàn vẹn của ứng dụng (App Check).</li>
+                    <li>Xác thực giao dịch mua trong ứng dụng (Cloud Functions).</li>
+                </ul>
+                <p class="mt-2 text-sm">Việc Google sử dụng thông tin của bạn tuân theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách bảo mật của Google</a>.</p>
+            </li>
+            <li><strong>Google Play Store / Apple App Store:</strong> Khi bạn thực hiện giao dịch mua trong ứng dụng, thông tin giao dịch được chia sẻ với cửa hàng ứng dụng tương ứng để xử lý thanh toán và xác thực. Việc sử dụng dữ liệu của họ tuân theo chính sách bảo mật của họ.</li>
+        </ul>
+        <p>Chúng tôi cũng có thể tiết lộ thông tin của bạn nếu pháp luật yêu cầu hoặc để bảo vệ quyền, tài sản và sự an toàn của chúng tôi hoặc của người khác.</p>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">4. BẢO MẬT THÔNG TIN CỦA BẠN</h2>
+
+        <p class="mb-6">Chúng tôi sử dụng các biện pháp bảo mật hành chính, kỹ thuật và vật lý để giúp bảo vệ thông tin cá nhân và dữ liệu kinh doanh của bạn.</p>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li>Dữ liệu đồng bộ hóa được lưu trữ trên Cloud Firestore và được bảo vệ bởi Quy tắc bảo mật Firebase (Firebase Security Rules), giới hạn quyền truy cập dữ liệu chỉ cho người dùng đã được xác thực sở hữu dữ liệu đó.</li>
+            <li>Firebase App Check giúp đảm bảo rằng chỉ Ứng dụng của chúng tôi mới có thể tương tác với cơ sở dữ liệu Firebase của bạn.</li>
+            <li>Mật khẩu của bạn được Firebase Authentication quản lý và mã hóa.</li>
+        </ul>
+        <p class="bg-gray-100 p-3 rounded border border-gray-200 text-sm">Mặc dù chúng tôi đã thực hiện các bước hợp lý để bảo mật thông tin bạn cung cấp cho chúng tôi, xin lưu ý rằng không có biện pháp bảo mật nào là hoàn hảo hoặc không thể xuyên thủng và không có phương pháp truyền dữ liệu nào có thể đảm bảo chống lại mọi sự chặn hoặc lạm dụng khác. Mọi thông tin được tiết lộ trực tuyến đều dễ bị chặn và lạm dụng bởi các bên không được phép. Do đó, chúng tôi không thể đảm bảo bảo mật hoàn toàn nếu bạn cung cấp thông tin cá nhân.</p>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">5. LƯU TRỮ VÀ XÓA DỮ LIỆU</h2>
+        <ul class="list-disc pl-6 space-y-4 mb-6">
+            <li><strong>Dữ liệu cục bộ:</strong> Dữ liệu kinh doanh (sản phẩm, giao dịch, cài đặt) được lưu trữ trên thiết bị của bạn miễn là Ứng dụng được cài đặt hoặc cho đến khi bạn xóa dữ liệu ứng dụng theo cách thủ công.</li>
+            <li><strong>Dữ liệu đám mây (Firestore):</strong> Đối với người dùng đã đăng nhập, dữ liệu kinh doanh của bạn được lưu trữ trên Firestore miễn là tài khoản của bạn tồn tại.</li>
+            <li>
+                <strong>Xóa tài khoản:</strong> Bạn có thể yêu cầu xóa tài khoản của mình vĩnh viễn thông qua màn hình "Tài khoản" trong Ứng dụng. Khi bạn xác nhận xóa tài khoản:
+                <ol class="list-decimal pl-6 mt-2 space-y-1">
+                    <li>Tất cả dữ liệu kinh doanh của bạn (sản phẩm, giao dịch, cài đặt) trên Cloud Firestore sẽ bị xóa.</li>
+                    <li>Dữ liệu cục bộ trên thiết bị hiện tại của bạn sẽ bị xóa.</li>
+                    <li>Tài khoản Firebase Authentication của bạn sẽ bị xóa.</li>
+                </ol>
+                <p class="mt-2 text-sm font-semibold">Lưu ý: Quá trình này không thể hoàn tác. Dữ liệu phân tích ẩn danh đã được thu thập có thể không bị xóa.</p>
+            </li>
+        </ul>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">6. QUYỀN CỦA BẠN</h2>
+
+        <p class="mb-6">Tùy thuộc vào luật pháp tại nơi bạn sinh sống, bạn có thể có các quyền sau đối với thông tin cá nhân của mình:</p>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+            <li><strong>Quyền truy cập:</strong> Yêu cầu truy cập vào dữ liệu cá nhân chúng tôi lưu giữ về bạn.</li>
+            <li><strong>Quyền chỉnh sửa:</strong> Yêu cầu sửa đổi thông tin không chính xác.</li>
+            <li><strong>Quyền xóa:</strong> Yêu cầu xóa tài khoản và dữ liệu liên quan (như mô tả ở Mục 5).</li>
+        </ul>
+        <p>Để thực hiện các quyền này, vui lòng liên hệ với chúng tôi theo thông tin bên dưới.</p>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">7. QUYỀN RIÊNG TƯ CỦA TRẺ EM</h2>
+
+        <p>Ứng dụng này không dành cho trẻ em dưới 13 tuổi (hoặc độ tuổi tối thiểu tương đương tại khu vực pháp lý liên quan). Chúng tôi không cố ý thu thập thông tin nhận dạng cá nhân từ trẻ em dưới độ tuổi này. Nếu bạn là cha mẹ hoặc người giám hộ và bạn biết rằng con mình đã cung cấp cho chúng tôi thông tin cá nhân, vui lòng liên hệ với chúng tôi. Nếu chúng tôi biết rằng chúng tôi đã thu thập thông tin cá nhân từ trẻ em mà không có sự đồng ý của cha mẹ, chúng tôi sẽ thực hiện các bước để xóa thông tin đó khỏi máy chủ của mình.</p>
+    </section>
+
+    <section class="mb-8">
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">8. THAY ĐỔI ĐỐI VỚI CHÍNH SÁCH NÀY</h2>
+
+        <p>Chúng tôi có thể cập nhật Chính sách bảo mật này theo thời gian. Phiên bản cập nhật sẽ được biểu thị bằng ngày "Ngày hiệu lực" được cập nhật và phiên bản cập nhật sẽ có hiệu lực ngay khi có thể truy cập được. Chúng tôi khuyến khích bạn xem lại chính sách bảo mật này thường xuyên để được thông báo về cách chúng tôi bảo vệ thông tin của bạn.</p>
+    </section>
+
+    <section>
+        <h2 class="text-2xl font-bold pb-2 mb-6 mt-10">9. LIÊN HỆ VỚI CHÚNG TÔI</h2>
+
+        <p class="mb-6">Nếu bạn có câu hỏi hoặc nhận xét về Chính sách bảo mật này, vui lòng liên hệ với chúng tôi tại:</p>
+        <p class="bg-gray-100 p-4 rounded border border-gray-200">
+            <strong>Yen Le</strong><br>
+            <a href="mailto:yenle.feedback@gmail.com">yenle.feedback@gmail.com</a>
+        </p>
+    </section>
+</div>
+</body>
+</html>
+
